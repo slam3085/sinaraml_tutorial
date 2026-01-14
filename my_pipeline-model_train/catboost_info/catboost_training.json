@@ -1,0 +1,6 @@
+{
+"meta":{"test_sets":["test"],"test_metrics":[{"best_value":"Min","name":"Logloss"}],"learn_metrics":[{"best_value":"Min","name":"Logloss"}],"launch_mode":"Train","parameters":"","iteration_count":2,"learn_sets":["learn"],"name":"experiment"},
+"iterations":[
+{"learn":[0.6656642222],"iteration":0,"passed_time":0.077594459,"remaining_time":0.077594459,"test":[0.6667821508]},
+{"learn":[0.6634548647],"iteration":1,"passed_time":0.07875175,"remaining_time":0,"test":[0.6638008044]}
+]}
